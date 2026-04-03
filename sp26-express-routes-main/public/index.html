@@ -1,0 +1,54 @@
+<!--
+  Name: Kai Lee
+  Date: 2026.04.02
+  CSC 372-01
+
+  This page displays the Jokebook app. It shows a random joke, loads joke
+  categories, searches jokes by category, and allows users to add new jokes.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8"/>
+	<title>Jokebook</title>
+	<script defer src="script.js"></script>
+	<link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+<h1>Jokebook</h1>
+
+<section>
+	<h2>Random Joke</h2>
+	<div id="randomJoke"></div>
+	<button id="random-btn">New Random Joke</button>
+</section>
+
+<section>
+	<h2>Categories</h2>
+	<button id="load-categories-btn">Load Categories</button>
+	<ul id="categoryList"></ul>
+</section>
+
+<section>
+	<h2>Search Category</h2>
+	<input id="categoryInput" placeholder="Enter category name" type="text"/>
+	<button id="search-category-btn">Search</button>
+</section>
+
+<section>
+	<h2>Jokes</h2>
+	<div id="joke-containers"></div>
+</section>
+
+<section>
+	<h2>Add Joke</h2>
+	<form id="joke-form">
+		<input id="newCategory" placeholder="Category" type="text"/>
+		<input id="newSetup" placeholder="Setup" type="text"/>
+		<input id="newDelivery" placeholder="Delivery" type="text"/>
+		<button type="submit">Add Joke</button>
+	</form>
+</section>
+
+</body>
+</html>

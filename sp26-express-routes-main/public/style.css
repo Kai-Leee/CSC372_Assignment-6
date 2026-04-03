@@ -1,0 +1,37 @@
+/*
+  Name: Kai Lee
+  Date: 2026.04.02
+  CSC 372-01
+
+  This page displays the Jokebook app. It shows a random joke, loads joke
+  categories, searches jokes by category, and allows users to add new jokes.
+ */
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+section {
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 6px 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+input {
+    padding: 6px;
+    border: 1px solid #ccc;
+}
